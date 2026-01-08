@@ -1,0 +1,64 @@
+
+================================================================================
+EMAIL SENDING SESSION STARTED
+================================================================================
+Session Time: 2026-01-08 02:19:45
+Total Recipients: 1556
+Total Email Accounts: 2
+Log File: logs\email_log_20260108_021945.txt
+================================================================================
+
+[2026-01-08 02:19:49] Row #1 | ✗ FAILED
+  → Recipient: Shreshtha Tiwari <0magic.of.art0@gmail.com>
+  → Order ID: 402-5315395-3424360
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:19:55] Row #2 | ✗ FAILED
+  → Recipient: Rinki <1984rinki1984@gmail.com>
+  → Order ID: 406-6740824-5018742
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:19:59] Row #3 | ✗ FAILED
+  → Recipient: Geeta <2002anjanj2002@gmail.com>
+  → Order ID: 406-4765279-7037106
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:01] Row #4 | ✗ FAILED
+  → Recipient: Ranveer Singh <220101120133@cutm.ac.in>
+  → Order ID: 407-3717822-3937934
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:04] Row #5 | ✗ FAILED
+  → Recipient: Arvind P <4arunkk@gmail.com>
+  → Order ID: 406-7330461-2675509
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:07] Row #6 | ✗ FAILED
+  → Recipient: Deepak <5.mepltv@gmail.com>
+  → Order ID: 406-2511315-9264330
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:10] Row #7 | ✗ FAILED
+  → Recipient: Goldi <55kajalsingh55@gmail.com>
+  → Order ID: 402-8365090-0927503
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:13] Row #8 | ✗ FAILED
+  → Recipient: Manoj9205 <6604manoj@gmail.com>
+  → Order ID: 405-4420360-0820339
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------
+[2026-01-08 02:20:15] Row #9 | ✗ FAILED
+  → Recipient: Annie <696annie666@gmail.com>
+  → Order ID: 406-7970020-9517905
+  → Account: chandanmallah19@gmail.com
+  → Error: 'ascii' codec can't encode character '\xa0' in position 31: ordinal not in range(128)
+--------------------------------------------------------------------------------

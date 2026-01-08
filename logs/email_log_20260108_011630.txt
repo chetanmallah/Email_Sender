@@ -1,0 +1,320 @@
+
+================================================================================
+EMAIL SENDING SESSION STARTED
+================================================================================
+Session Time: 2026-01-08 01:16:30
+Total Recipients: 1556
+Total Email Accounts: 1
+Log File: logs\email_log_20260108_011630.txt
+================================================================================
+
+[2026-01-08 01:16:35] Row #1 | ✓ SUCCESS
+  → Recipient: Shreshtha Tiwari <chndnmallah2@gmail.com>
+  → Order ID: 402-5315395-3424360
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:16:42] Row #2 | ✓ SUCCESS
+  → Recipient: Shreshtha Tiwari <0magic.of.art0@gmail.com>
+  → Order ID: 402-5315395-3424360
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:16:50] Row #3 | ✓ SUCCESS
+  → Recipient: Rinki <1984rinki1984@gmail.com>
+  → Order ID: 406-6740824-5018742
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:16:57] Row #4 | ✓ SUCCESS
+  → Recipient: Geeta <2002anjanj2002@gmail.com>
+  → Order ID: 406-4765279-7037106
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:05] Row #5 | ✓ SUCCESS
+  → Recipient: Ranveer Singh <220101120133@cutm.ac.in>
+  → Order ID: 407-3717822-3937934
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:12] Row #6 | ✓ SUCCESS
+  → Recipient: Arvind P <4arunkk@gmail.com>
+  → Order ID: 406-7330461-2675509
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:19] Row #7 | ✓ SUCCESS
+  → Recipient: Deepak <5.mepltv@gmail.com>
+  → Order ID: 406-2511315-9264330
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:27] Row #8 | ✓ SUCCESS
+  → Recipient: Goldi <55kajalsingh55@gmail.com>
+  → Order ID: 402-8365090-0927503
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:34] Row #9 | ✓ SUCCESS
+  → Recipient: Manoj9205 <6604manoj@gmail.com>
+  → Order ID: 405-4420360-0820339
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:41] Row #10 | ✓ SUCCESS
+  → Recipient: Annie <696annie666@gmail.com>
+  → Order ID: 406-7970020-9517905
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:49] Row #11 | ✓ SUCCESS
+  → Recipient: priyanka jain <8priyankajain@gmail.com>
+  → Order ID: 171-0475092-5256325
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:17:56] Row #12 | ✓ SUCCESS
+  → Recipient: Athira OK <a4athira@gmail.com>
+  → Order ID: 405-4555183-5311500
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:04] Row #13 | ✓ SUCCESS
+  → Recipient: Athira OK <a4athira@gmail.com>
+  → Order ID: 405-3183056-7918757
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:11] Row #14 | ✓ SUCCESS
+  → Recipient: Rahul <a9812567387@gmail.com>
+  → Order ID: 402-7844815-6826750
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:18] Row #15 | ✓ SUCCESS
+  → Recipient: Aditya <aadi.max13@gmail.com>
+  → Order ID: 405-6007321-3506753
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:26] Row #16 | ✓ SUCCESS
+  → Recipient: Aadil Jabbiulla <aadiljabbiulla356@gmail.com>
+  → Order ID: 404-7322230-3566701
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:33] Row #17 | ✓ SUCCESS
+  → Recipient: Aadil Jabbiulla <aadiljabbiulla356@gmail.com>
+  → Order ID: 404-0638076-4655528
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:40] Row #18 | ✓ SUCCESS
+  → Recipient: Aarfa Arif <aarfaarif27@gmail.com>
+  → Order ID: 402-9623316-6469120
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:49] Row #19 | ✓ SUCCESS
+  → Recipient: Shruti Joshi <aarohiananta@gmail.com>
+  → Order ID: 406-9104146-3924304
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:18:57] Row #20 | ✓ SUCCESS
+  → Recipient: Shruti Joshi <aarohiananta@gmail.com>
+  → Order ID: 406-5400532-0899523
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:04] Row #21 | ✗ FAILED
+  → Recipient: Shruti Joshi <aarohiananta@gmail.com>
+  → Order ID: 406-6571279-1413102
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 41be03b00d2f7-c4cbf28f6cdsm5800376a12.6 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:07] Row #22 | ✗ FAILED
+  → Recipient: Qnnie <aartiyadav989946@gmail.com>
+  → Order ID: 403-4816242-4493911
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 41be03b00d2f7-c4cc8d292fcsm5837905a12.20 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:11] Row #23 | ✗ FAILED
+  → Recipient: Renu <aashi13may@gmail.com>
+  → Order ID: 407-0867039-5473122
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c48c0asm58483905ad.31 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:15] Row #24 | ✗ FAILED
+  → Recipient: Aashif <aashifchimpa87@gmail.com>
+  → Order ID: 405-1413615-9816301
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819c52fd904sm5628191b3a.33 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:19] Row #25 | ✗ FAILED
+  → Recipient: Ankita Manna <aashking6062@gmail.com>
+  → Order ID: 406-1059109-5125931
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e7a3c6fdsm47913995ad.15 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:23] Row #26 | ✗ FAILED
+  → Recipient: Ankita Manna <aashking6062@gmail.com>
+  → Order ID: 406-6496378-0082743
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819c59e83bcsm5653354b3a.56 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:28] Row #27 | ✗ FAILED
+  → Recipient: Shubham Kumar Sonu <aashubhamkumarsonu@gmail.com>
+  → Order ID: 407-1818931-8204311
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cd46a9sm58378855ad.93 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:33] Row #28 | ✗ FAILED
+  → Recipient: Abid <abdulla.shaik9908@gmail.com>
+  → Order ID: 403-8333832-2186765
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5f8b0f67sm5744627a91.15 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:41] Row #29 | ✗ FAILED
+  → Recipient: Abhishek Choudhary <abhi.choudhary55@gmail.com>
+  → Order ID: 404-9523847-1867546
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819baa195casm5689455b3a.14 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:45] Row #30 | ✗ FAILED
+  → Recipient: Harendra kumar <abhi26verma005@gmail.com>
+  → Order ID: 407-4333033-6908362
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c3a51dsm58427855ad.18 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:49] Row #31 | ✗ FAILED
+  → Recipient: Arpana ojha <abhi676999@gmail.com>
+  → Order ID: 404-2226397-2913957
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c48d77sm57085995ad.41 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:53] Row #32 | ✗ FAILED
+  → Recipient: Abhilasha kalokhe <abhilasha.kalokhe@gmail.com>
+  → Order ID: 406-2720825-4675552
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819bafe96absm5655791b3a.17 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:19:57] Row #33 | ✗ FAILED
+  → Recipient: Aditya Kumar <abhinav.kp0702@gmail.com>
+  → Order ID: 171-8893431-6508342
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cc88e3sm57106665ad.75 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:01] Row #34 | ✗ FAILED
+  → Recipient: Abhinandan Sharma <abhisharmadausa@gmail.com>
+  → Order ID: 408-4799433-5680320
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c4795fsm58563805ad.33 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:06] Row #35 | ✗ FAILED
+  → Recipient: Abhishek <abhishek.silverspaceinc@gmail.com>
+  → Order ID: 403-2818844-6996307
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cc8920sm57329145ad.85 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:10] Row #36 | ✗ FAILED
+  → Recipient: Meenakshi badlani <abhishek291294@gmail.com>
+  → Order ID: 403-5762366-2035501
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819baa1936dsm5643168b3a.12 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:14] Row #37 | ✗ FAILED
+  → Recipient: anaya <abhishekanandece@gmail.com>
+  → Order ID: 404-0281632-5393108
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5f88efb5sm5778773a91.10 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:19] Row #38 | ✗ FAILED
+  → Recipient: ishan <abhishekanandece@gmail.com>
+  → Order ID: 403-7757880-5015523
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5fb74435sm5756582a91.14 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:24] Row #39 | ✗ FAILED
+  → Recipient: kanika <abhishekanandece@gmail.com>
+  → Order ID: 404-3515411-7276367
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819c52fd904sm5629559b3a.33 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:28] Row #40 | ✗ FAILED
+  → Recipient: Varsha dhakad <abhishekdhakad810@gmail.com>
+  → Order ID: 407-6793982-0721118
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cb2d79sm58757615ad.56 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:31] Row #41 | ✗ FAILED
+  → Recipient: Varsha dhakad <abhishekdhakad810@gmail.com>
+  → Order ID: 407-5061718-9424358
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819c52fc9bdsm5653866b3a.32 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:35] Row #42 | ✗ FAILED
+  → Recipient: Abhishek Singh <abhisi785@gmail.com>
+  → Order ID: 404-6314802-7653943
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 41be03b00d2f7-c4cbfc2f481sm5851592a12.10 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:39] Row #43 | ✗ FAILED
+  → Recipient: Ashok Roy <abir302.ar@gmail.com>
+  → Order ID: 407-0677755-9869139
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c39fefsm58408125ad.17 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:43] Row #44 | ✗ FAILED
+  → Recipient: Bhagyashri jadhav <absgallerycreations@gmail.com>
+  → Order ID: 406-6931210-4089169
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cc88cdsm57386345ad.73 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:48] Row #45 | ✗ FAILED
+  → Recipient: Ajay Adsul <absgallerycreations@gmail.com>
+  → Order ID: 408-8290303-6685900
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819bafe991dsm5635338b3a.16 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:53] Row #46 | ✗ FAILED
+  → Recipient: Deepak <adhikarivishnu696@gmail.com>
+  → Order ID: 402-2889829-6969116
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 41be03b00d2f7-c50347bc321sm3570575a12.18 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:20:56] Row #47 | ✗ FAILED
+  → Recipient: Adarsha <adi.miraje@gmail.com>
+  → Order ID: 406-2000946-7060305
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-81a8fafaefdsm5238617b3a.45 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:00] Row #48 | ✗ FAILED
+  → Recipient: Aditi Garg <aditigarg2107@gmail.com>
+  → Order ID: 403-2858379-5925118
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cc87f8sm57299295ad.77 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:04] Row #49 | ✗ FAILED
+  → Recipient: Aditya <adityaravat86@gmail.com>
+  → Order ID: 171-0555414-9170732
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3c4795fsm58573675ad.33 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:09] Row #50 | ✗ FAILED
+  → Recipient: Aditya <adityaravat86@gmail.com>
+  → Order ID: 171-4408115-0490757
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5f88e95dsm5750178a91.12 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:14] Row #51 | ✗ FAILED
+  → Recipient: Sagar <adityasharma9582@gmail.com>
+  → Order ID: 405-8032743-6527560
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 41be03b00d2f7-c4cc8d29516sm5876885a12.19 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:18] Row #52 | ✗ FAILED
+  → Recipient: Aditya singh <adityasingh240298@gmail.com>
+  → Order ID: 404-5426185-4701918
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d2e1a72fcca58-819bab0da0bsm5567931b3a.13 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:22] Row #53 | ✗ FAILED
+  → Recipient: Rufaida <aezazbangi0@gmail.com>
+  → Order ID: 171-3570339-0780308
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5f88e968sm5820782a91.9 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:27] Row #54 | ✗ FAILED
+  → Recipient: Afreen Banu <agarwalaadi11319@gmail.com>
+  → Order ID: 171-4793780-6137136
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 98e67ed59e1d1-34f5f7b1cc1sm5811032a91.2 - gsmtp')
+--------------------------------------------------------------------------------
+[2026-01-08 01:21:31] Row #55 | ✗ FAILED
+  → Recipient: Aditi Agarwal <agarwalaadi11319@gmail.com>
+  → Order ID: 171-0534679-2767508
+  → Account: brandcrafter1234@gmail.com
+  → Error: (550, b'5.4.5 Daily user sending limit exceeded. For more information on Gmail\n5.4.5 sending limits go to\n5.4.5  https://support.google.com/a/answer/166852 d9443c01a7336-2a3e3cb2c0fsm57973625ad.66 - gsmtp')
+--------------------------------------------------------------------------------

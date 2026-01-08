@@ -1,0 +1,49 @@
+
+================================================================================
+EMAIL SENDING SESSION STARTED
+================================================================================
+Session Time: 2026-01-08 00:28:54
+Total Recipients: 5
+Total Email Accounts: 1
+Log File: logs\email_log_20260108_002854.txt
+================================================================================
+
+[2026-01-08 00:29:00] Row #1 | ✓ SUCCESS
+  → Recipient: Alice Smith <chandanmallah22@gmail.com>
+  → Order ID: 12345
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 00:29:05] Row #2 | ✓ SUCCESS
+  → Recipient: Bob Johnson <chndnmallah2@gmail.com>
+  → Order ID: 12346
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 00:29:12] Row #3 | ✓ SUCCESS
+  → Recipient: Eve Brown <chandanmallah222@gmail.com>
+  → Order ID: 12347
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 00:29:18] Row #4 | ✓ SUCCESS
+  → Recipient: Pranav <pranavrajkgg55@gmail.com>
+  → Order ID: 3256
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+[2026-01-08 00:29:24] Row #5 | ✓ SUCCESS
+  → Recipient: Pooja <poojashing115@gmail.com>
+  → Order ID: 3256
+  → Account: brandcrafter1234@gmail.com
+--------------------------------------------------------------------------------
+
+================================================================================
+EMAIL SENDING SESSION COMPLETED
+================================================================================
+✓ Emails Sent Successfully: 5
+✗ Emails Failed: 0
+━ Total Processed: 5
+% Success Rate: 100.00%
+⏱ Total Time: 29.34 seconds
+⏱ Session End: 2026-01-08 00:29:24
+================================================================================
+
+📄 Text Log: logs\email_log_20260108_002854.txt
+📊 Excel Report: logs\email_log_20260108_002854.xlsx

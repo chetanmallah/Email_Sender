@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandCrafter - Bulk Email Sender</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .brand-name {
+            color: white;
+        }
+        
+        .brand-highlight {
+            color: #FF9500;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        .upload-area {
+            border: 2px dashed #667eea;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .upload-area:hover {
+            border-color: #764ba2;
+            background: #f8f9ff;
+        }
+        
+        input[type="file"] {
+            display: none;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, #FF9500 0%, #FF7700 100%);
+            color: white;
+            font-size: 18px;
+            padding: 15px 40px;
+        }
+        
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(255, 149, 0, 0.4);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .info-box {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid #2196F3;
+        }
+        
+        .success-box {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        .error-box {
+            background: #ffebee;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid #f44336;
+        }
+        
+        select, input[type="text"], input[type="number"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            transition: border 0.3s;
+        }
+        
+        select:focus, input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 600;
+        }
+        
+        .progress-container {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .progress-bar-container {
+            width: 100%;
+            background: #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 30px;
+            margin-top: 10px;
+        }
+        
+        .progress-bar {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #4CAF50, #45a049);
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .download-section {
+            margin-top: 20px;
+            padding: 20px;
+            background: #e8f5e9;
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .download-section a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+            transition: all 0.3s;
+        }
+        
+        .download-section a:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><span class="brand-name">Brand</span><span class="brand-highlight">Crafter</span></h1>
+            <p>Professional Bulk Email Sender with Background Processing</p>
+        </div>
+        
+        <div class="content">
+            <!-- Email Accounts Upload -->
+            <div class="section">
+                <h2>📧 Step 1: Upload Email Accounts</h2>
+                <div class="upload-area" onclick="document.getElementById('accountFile').click()">
+                    <p style="font-size: 18px; color: #666; margin-bottom: 10px;">📁 Click to upload Excel file</p>
+                    <p style="font-size: 14px; color: #999;">Required columns: Email, App Password, Sender Name (optional)</p>
+                </div>
+                <input type="file" id="accountFile" accept=".xlsx,.xls" onchange="uploadAccounts()">
+                <div id="accountStatus"></div>
+            </div>
+            
+            <!-- Recipients Upload -->
+            <div class="section">
+                <h2>👥 Step 2: Upload Recipients</h2>
+                <div class="upload-area" onclick="document.getElementById('recipientFile').click()">
+                    <p style="font-size: 18px; color: #666; margin-bottom: 10px;">📁 Click to upload Excel file</p>
+                    <p style="font-size: 14px; color: #999;">Must include: Reviewer Email, Reviewer Name, Order ID, Brand, etc.</p>
+                </div>
+                <input type="file" id="recipientFile" accept=".xlsx,.xls" onchange="uploadRecipients()">
+                <div id="recipientStatus"></div>
+            </div>
+            
+            <!-- Email Configuration -->
+            <div class="section">
+                <h2>⚙️ Step 3: Configure & Send</h2>
+                
+                <label for="emailType">Email Type:</label>
+                <select id="emailType">
+                    <option value="pending">Pending Submission</option>
+                    <option value="rejected">Rejected Submission</option>
+                </select>
+                
+                <label for="smtpHost">SMTP Host:</label>
+                <input type="text" id="smtpHost" value="smtp.gmail.com" placeholder="smtp.gmail.com">
+                
+                <label for="smtpPort">SMTP Port:</label>
+                <input type="number" id="smtpPort" value="587" placeholder="587">
+                
+                <button class="btn btn-success" id="sendBtn" onclick="sendBulkEmails()">
+                    🚀 Send Bulk Emails
+                </button>
+                
+                <!-- Progress Container -->
+                <div class="progress-container" id="progressContainer">
+                    <strong id="progressText">Starting...</strong>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                </div>
+                
+                <!-- Download Section -->
+                <div class="download-section" id="downloadSection">
+                    <h3>📊 Download Reports:</h3>
+                    <div id="downloadLinks"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let emailAccounts = null;
+        let recipients = null;
+        
+        async function uploadAccounts() {
+            const fileInput = document.getElementById('accountFile');
+            const file = fileInput.files[0];
+            
+            if (!file) return;
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            
+            try {
+                const response = await fetch('http://127.0.0.1:5000/api/upload-accounts', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    emailAccounts = result.accounts;
+                    document.getElementById('accountStatus').innerHTML = `
+                        <div class="success-box">
+                            ✅ Successfully loaded ${result.count} email accounts!
+                        </div>
+                    `;
+                } else {
+                    document.getElementById('accountStatus').innerHTML = `
+                        <div class="error-box">
+                            ❌ Error: ${result.error}
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                document.getElementById('accountStatus').innerHTML = `
+                    <div class="error-box">
+                        ❌ Error: ${error.message}
+                    </div>
+                `;
+            }
+        }
+        
+        async function uploadRecipients() {
+            const fileInput = document.getElementById('recipientFile');
+            const file = fileInput.files[0];
+            
+            if (!file) return;
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            
+            try {
+                const response = await fetch('http://127.0.0.1:5000/api/upload-recipients', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    recipients = result.data;
+                    document.getElementById('recipientStatus').innerHTML = `
+                        <div class="success-box">
+                            ✅ Successfully loaded ${result.count} recipients!
+                        </div>
+                    `;
+                } else {
+                    document.getElementById('recipientStatus').innerHTML = `
+                        <div class="error-box">
+                            ❌ Error: ${result.error}
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                document.getElementById('recipientStatus').innerHTML = `
+                    <div class="error-box">
+                        ❌ Error: ${error.message}
+                    </div>
+                `;
+            }
+        }
+        
+        async function sendBulkEmails() {
+            // Validation
+            if (!emailAccounts || emailAccounts.length === 0) {
+                alert('⚠️ Please upload email accounts first!');
+                return;
+            }
+            
+            if (!recipients || recipients.length === 0) {
+                alert('⚠️ Please upload recipients first!');
+                return;
+            }
+            
+            // ✅ REMOVED THE 99 EMAIL LIMIT CHECK
+            // Now handles unlimited emails with background processing
+            
+            // Confirmation for large batches
+            if (recipients.length > 500) {
+                const estimatedMinutes = Math.ceil(recipients.length * 2 / 60);
+                if (!confirm(`📧 You are about to send ${recipients.length} emails.\n\n⏱️ Estimated time: ~${estimatedMinutes} minutes\n\n✅ This will run in the background.\n\nContinue?`)) {
+                    return;
+                }
+            }
+            
+            const sendBtn = document.getElementById('sendBtn');
+            const originalText = sendBtn.textContent;
+            sendBtn.disabled = true;
+            sendBtn.textContent = '⏳ Starting...';
+            
+            try {
+                const response = await fetch('http://127.0.0.1:5000/api/send-bulk-emails', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        smtp_host: document.getElementById('smtpHost').value,
+                        smtp_port: document.getElementById('smtpPort').value,
+                        email_type: document.getElementById('emailType').value
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    alert(`✅ Email sending started in background!\n\nJob ID: ${result.job_id}\nTotal Emails: ${result.total_emails}\n\nProgress will be shown below.`);
+                    
+                    // Show progress container
+                    document.getElementById('progressContainer').style.display = 'block';
+                    
+                    // Start monitoring
+                    monitorJobProgress(result.job_id);
+                } else {
+                    alert('❌ Error: ' + result.error);
+                    sendBtn.disabled = false;
+                    sendBtn.textContent = originalText;
+                }
+                
+            } catch (error) {
+                alert('❌ Error: ' + error.message);
+                sendBtn.disabled = false;
+                sendBtn.textContent = originalText;
+            }
+        }
+        
+        function monitorJobProgress(jobId) {
+            const intervalId = setInterval(async () => {
+                try {
+                    const response = await fetch(`http://127.0.0.1:5000/api/job-status/${jobId}`);
+                    const status = await response.json();
+                    
+                    // Update progress
+                    const progressBar = document.getElementById('progressBar');
+                    const progressText = document.getElementById('progressText');
+                    
+                    progressBar.style.width = status.progress + '%';
+                    progressBar.textContent = Math.round(status.progress) + '%';
+                    progressText.innerHTML = `
+                        📊 Progress: ${status.processed}/${status.total} emails 
+                        | ✅ Success: ${status.success} 
+                        | ❌ Failed: ${status.failed}
+                    `;
+                    
+                    // Check if completed
+                    if (status.status === 'completed') {
+                        clearInterval(intervalId);
+                        
+                        progressBar.style.width = '100%';
+                        progressBar.textContent = '100%';
+                        progressText.innerHTML = `
+                            ✅ <strong>Completed!</strong> 
+                            | Total: ${status.total} 
+                            | Success: ${status.success} 
+                            | Failed: ${status.failed}
+                        `;
+                        
+                        // Show download section
+                        if (status.log_files) {
+                            const downloadSection = document.getElementById('downloadSection');
+                            const downloadLinks = document.getElementById('downloadLinks');
+                            
+                            downloadLinks.innerHTML = `
+                                <a href="http://127.0.0.1:5000/api/download-log/${status.log_files.text_log}" download>
+                                    📄 Download Text Log
+                                </a>
+                                <a href="http://127.0.0.1:5000/api/download-log/${status.log_files.excel_report}" download>
+                                    📊 Download Excel Report
+                                </a>
+                            `;
+                            
+                            downloadSection.style.display = 'block';
+                        }
+                        
+                        // Re-enable button
+                        const sendBtn = document.getElementById('sendBtn');
+                        sendBtn.disabled = false;
+                        sendBtn.textContent = '🚀 Send Bulk Emails';
+                        
+                        alert(`✅ All emails processed!\n\n✓ Success: ${status.success}\n✗ Failed: ${status.failed}\n\nDownload the reports below for details.`);
+                    }
+                    
+                } catch (error) {
+                    console.error('Error checking status:', error);
+                }
+            }, 3000); // Check every 3 seconds
+        }
+    </script>
+</body>
+</html>
